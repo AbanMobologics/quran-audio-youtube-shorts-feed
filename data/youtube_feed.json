@@ -1,9 +1,49 @@
 {
   "schemaVersion": 1,
-  "feedVersion": 357,
-  "generatedAt": "2026-12-19T22:44:07Z",
-  "expiresAt": "2026-12-20T22:44:07Z",
+  "feedVersion": 358,
+  "generatedAt": "2026-12-20T03:26:12Z",
+  "expiresAt": "2026-12-21T03:26:12Z",
   "items": [
+    {
+      "videoId": "QFEiKgjnpRA",
+      "title": "Surah Ad-Duha | Beautiful & Heart Touching Quran Recitation | Peaceful Tilawat #shorts #surah",
+      "channelId": "UChd7-NpnlPP0HBZWLABUSEQ",
+      "channelTitle": "Quranic Noor Recitation",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QFEiKgjnpRA/hqdefault.jpg",
+      "publishedAt": "2026-12-20T02:36:27Z",
+      "durationSeconds": 60,
+      "category": "surah"
+    },
+    {
+      "videoId": "dwDBJPHjq9A",
+      "title": "Surah Al-Kawthar | Inna A'tainakal Kawthar | Heart Touching Tilawat #shorts",
+      "channelId": "UCpEaDAu4HU5fTnp0ZlmR-zA",
+      "channelTitle": "AL-QURANFANS",
+      "thumbnailUrl": "https://i.ytimg.com/vi/dwDBJPHjq9A/hqdefault.jpg",
+      "publishedAt": "2026-12-20T02:20:15Z",
+      "durationSeconds": 18,
+      "category": "surah"
+    },
+    {
+      "videoId": "Vvdsp7gyQ4I",
+      "title": "سورة الكهف تلاوة القرآن الكريم استخدام الصوت #quran #tilawat #dakwah #doa #islam #shorts",
+      "channelId": "UCyM67WVFoxHns0AHaioBy3g",
+      "channelTitle": "Amalan Akhirat Kita",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Vvdsp7gyQ4I/hqdefault.jpg",
+      "publishedAt": "2026-12-20T01:05:35Z",
+      "durationSeconds": 33,
+      "category": "surah"
+    },
+    {
+      "videoId": "TQzUfh21xd4",
+      "title": "Surah Al-Kawthar | Heart Touching Tilawat #shorts",
+      "channelId": "UCaph0zbMTIm7XtBTiLv_YPg",
+      "channelTitle": "Holy Recitor",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TQzUfh21xd4/hqdefault.jpg",
+      "publishedAt": "2026-12-20T00:00:24Z",
+      "durationSeconds": 28,
+      "category": "surah"
+    },
     {
       "videoId": "QnlK6ZeQXpc",
       "title": "Allah Has Not Left You ❤️ | Surah Ad-Duha | Beautiful Quran Recitation",
@@ -35,6 +75,16 @@
       "category": "surah"
     },
     {
+      "videoId": "wJrbfp7ZgyQ",
+      "title": "Surah Al-Ankabut: Beautiful Recitation by Abdul Rahman Mossad #quran #recitation #tilawat #surah",
+      "channelId": "UCxy4ILm35-2TOfMDq5rUlRQ",
+      "channelTitle": "True Islam Vibe",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wJrbfp7ZgyQ/hqdefault.jpg",
+      "publishedAt": "2026-12-19T17:52:28Z",
+      "durationSeconds": 33,
+      "category": "surah"
+    },
+    {
       "videoId": "lRjbrfOA7Wo",
       "title": "Surah Al-Kausar With Urdu Translation | Dil Ko Sukoon Dene Wali Tilawat",
       "channelId": "UCur0KEXbldhkB1I9TM0vJ5g",
@@ -42,36 +92,6 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/lRjbrfOA7Wo/hqdefault.jpg",
       "publishedAt": "2026-12-19T17:07:51Z",
       "durationSeconds": 29,
-      "category": "surah"
-    },
-    {
-      "videoId": "PcRrO5OM8m4",
-      "title": "Surah As-Saff (سورة الصف) | Beautiful Recitation, Victory From Allah — Yasser Al-Dosari Part 6",
-      "channelId": "UCMmh8Cpl4URZybNebJzWvMQ",
-      "channelTitle": "Harbor of Noor",
-      "thumbnailUrl": "https://i.ytimg.com/vi/PcRrO5OM8m4/hqdefault.jpg",
-      "publishedAt": "2026-12-19T16:03:25Z",
-      "durationSeconds": 38,
-      "category": "surah"
-    },
-    {
-      "videoId": "MjG5oUcVeVE",
-      "title": "Surah Al-Hashr Full | Beautiful Quran Recitation | Heart Touching Tilawat | سورة الحشر",
-      "channelId": "UCWZJ13UPcXjcMBkN6RC1TgA",
-      "channelTitle": "Muhammad Salman Latif",
-      "thumbnailUrl": "https://i.ytimg.com/vi/MjG5oUcVeVE/hqdefault.jpg",
-      "publishedAt": "2026-12-19T16:00:31Z",
-      "durationSeconds": 53,
-      "category": "surah"
-    },
-    {
-      "videoId": "aqz-nZFJk_4",
-      "title": "سورة الفتح تلاوة القرآن الكريم استخدام الصوت #quran #tilawat #dakwah #doa #islam #shorts",
-      "channelId": "UCyM67WVFoxHns0AHaioBy3g",
-      "channelTitle": "Amalan Akhirat Kita",
-      "thumbnailUrl": "https://i.ytimg.com/vi/aqz-nZFJk_4/hqdefault.jpg",
-      "publishedAt": "2026-12-19T15:13:40Z",
-      "durationSeconds": 53,
       "category": "surah"
     },
     {
@@ -85,33 +105,13 @@
       "category": "surah"
     },
     {
-      "videoId": "xIlnDb4xs8Q",
-      "title": "#Quran#QuranRecitation#Tilawat #QuranQuotes#Ayat#HolyQuran #Surah#QuranVerses#DailyQuran #Recitation",
-      "channelId": "UCP5Yo_CwzqLB6kEOnE3mXsA",
-      "channelTitle": "10 Million Subscribers",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xIlnDb4xs8Q/hqdefault.jpg",
-      "publishedAt": "2026-12-19T14:38:24Z",
-      "durationSeconds": 17,
-      "category": "ayah"
-    },
-    {
-      "videoId": "raqxRXuk9aA",
-      "title": "Quran Tilawat,  Surah Yaseen  Part 21 #quran #Tilawat   #قرآن  #قراءة #fypシ",
-      "channelId": "UCKz5Ctup6LWNQ4tlLOyABkA",
-      "channelTitle": "Quran  Learning",
-      "thumbnailUrl": "https://i.ytimg.com/vi/raqxRXuk9aA/hqdefault.jpg",
-      "publishedAt": "2026-12-19T14:24:50Z",
-      "durationSeconds": 31,
-      "category": "surah"
-    },
-    {
-      "videoId": "5gXOj86Gr7w",
-      "title": "Surah Al Fatiha | Beautiful Quran Recitation by Ala Aqel ❤️ #Shorts",
-      "channelId": "UCFyW1ikE3YVHSs3pw3nxnaw",
-      "channelTitle": "Tilawat-e-Noor",
-      "thumbnailUrl": "https://i.ytimg.com/vi/5gXOj86Gr7w/hqdefault.jpg",
-      "publishedAt": "2026-12-19T14:00:25Z",
-      "durationSeconds": 32,
+      "videoId": "eAQr2uYW6Yw",
+      "title": "Surah At Tin ❤️ Allah Created You in the Best Form | Beautiful Quran Recitation",
+      "channelId": "UC4YU-Vz39DuZL4pExKE__cQ",
+      "channelTitle": "The Voice Of Quran Majeed",
+      "thumbnailUrl": "https://i.ytimg.com/vi/eAQr2uYW6Yw/hqdefault.jpg",
+      "publishedAt": "2026-12-19T15:00:30Z",
+      "durationSeconds": 46,
       "category": "surah"
     },
     {
@@ -125,14 +125,14 @@
       "category": "surah"
     },
     {
-      "videoId": "nwwIF3cDW2I",
-      "title": "SURAH ASH-SHARH AFTER EVERY HARDSHIP COMES EASE | BEAUTIFUL QURAN RECITATION HEART TOUCHING VERSES",
-      "channelId": "UC4lqW0SaOevPkZl6JCtjh9Q",
-      "channelTitle": "lslamic calender",
-      "thumbnailUrl": "https://i.ytimg.com/vi/nwwIF3cDW2I/hqdefault.jpg",
-      "publishedAt": "2026-12-19T13:00:32Z",
-      "durationSeconds": 27,
-      "category": "ayah"
+      "videoId": "4Eyacb0Pll4",
+      "title": "Beautiful Quran Recitation | إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ | Tajweed & Makhraj 3D",
+      "channelId": "UCHY54DYrwVkPvsMDLB67xuQ",
+      "channelTitle": "QuranVoice Lab",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4Eyacb0Pll4/hqdefault.jpg",
+      "publishedAt": "2026-12-19T13:22:07Z",
+      "durationSeconds": 11,
+      "category": "recitation"
     },
     {
       "videoId": "D-ZsoRvQ754",
@@ -145,13 +145,13 @@
       "category": "ayah"
     },
     {
-      "videoId": "4R4mE6IXEs8",
-      "title": "Surah Al-Fatiha | The Most Beautiful Quran Recitation That Touches the Soul | Peaceful Tilawat -Egzo",
-      "channelId": "UCMlP9qNXsHkhYxadNME-YSw",
-      "channelTitle": "Quran Daily",
-      "thumbnailUrl": "https://i.ytimg.com/vi/4R4mE6IXEs8/hqdefault.jpg",
-      "publishedAt": "2026-12-19T12:03:18Z",
-      "durationSeconds": 36,
+      "videoId": "hvIEtSaoABY",
+      "title": "🌙 Surah Al-Falaq ❤️ Powerful Quran Recitation| سورة الفلق | Protection all🤲 Egzon - #shorts #alfalak",
+      "channelId": "UCcrk6zR55g1x_u5OlVgdmQg",
+      "channelTitle": "Noor- e - aayat",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hvIEtSaoABY/hqdefault.jpg",
+      "publishedAt": "2026-12-19T12:30:18Z",
+      "durationSeconds": 25,
       "category": "surah"
     },
     {
@@ -162,6 +162,16 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/Mvou67J22M0/hqdefault.jpg",
       "publishedAt": "2026-12-19T12:00:37Z",
       "durationSeconds": 32,
+      "category": "surah"
+    },
+    {
+      "videoId": "PjRqdC7LbNI",
+      "title": "Surah Ash Sharh | Beautiful Quran Recitation | سورة الشرح | Holy Quran #shorts",
+      "channelId": "UCN8hs1ST8_OCQxtIsosRsfQ",
+      "channelTitle": "Quran Recitation Daily",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PjRqdC7LbNI/hqdefault.jpg",
+      "publishedAt": "2026-12-19T11:03:12Z",
+      "durationSeconds": 31,
       "category": "surah"
     },
     {
@@ -185,16 +195,6 @@
       "category": "recitation"
     },
     {
-      "videoId": "h6EmZK9d25I",
-      "title": "Surah Al-Fatiha 🌿 | A Beautiful Quran Recitation That Touches the Heart#tilawat #shorts #islam",
-      "channelId": "UCz9J3o9THCUc-HWSd27wu-g",
-      "channelTitle": "Hafiz Hayat 850",
-      "thumbnailUrl": "https://i.ytimg.com/vi/h6EmZK9d25I/hqdefault.jpg",
-      "publishedAt": "2026-12-19T09:03:39Z",
-      "durationSeconds": 33,
-      "category": "surah"
-    },
-    {
       "videoId": "Di-ViAmoOXA",
       "title": "1MashaAllah! Beautiful quran Recitation gm ❤️🕌 #vairalvideo #trendingreels #islamicreels #shorts",
       "channelId": "UCULGcdUXKEQsir98PmfYDqg",
@@ -205,52 +205,12 @@
       "category": "recitation"
     },
     {
-      "videoId": "0HlL7K5p18Q",
-      "title": "Beautiful Quran Recitation | Peaceful Heart 🤍📖 #quran",
-      "channelId": "UCGW9aXTaElpc0yiB01GEFaA",
-      "channelTitle": "beautifulQuranTilawat",
-      "thumbnailUrl": "https://i.ytimg.com/vi/0HlL7K5p18Q/hqdefault.jpg",
-      "publishedAt": "2026-12-19T06:26:05Z",
-      "durationSeconds": 20,
-      "category": "recitation"
-    },
-    {
       "videoId": "bKj6Onyhzv0",
       "title": "Surah Al-Fatiha | Beautiful Quran Recitation | سورة الفاتحة | Egzon #Shorts #alfatihah EP547",
       "channelId": "UCMlP9qNXsHkhYxadNME-YSw",
       "channelTitle": "Quran Daily",
       "thumbnailUrl": "https://i.ytimg.com/vi/bKj6Onyhzv0/hqdefault.jpg",
       "publishedAt": "2026-12-19T06:00:15Z",
-      "durationSeconds": 35,
-      "category": "surah"
-    },
-    {
-      "videoId": "0q6awdsoDtw",
-      "title": "Surah Al-Fatiha | Beautiful Quran Recitation | سورة الفاتحة | Egzon #Shorts #alfatihah EP545",
-      "channelId": "UCMlP9qNXsHkhYxadNME-YSw",
-      "channelTitle": "Quran Daily",
-      "thumbnailUrl": "https://i.ytimg.com/vi/0q6awdsoDtw/hqdefault.jpg",
-      "publishedAt": "2026-12-19T05:00:14Z",
-      "durationSeconds": 35,
-      "category": "surah"
-    },
-    {
-      "videoId": "JUGSNCAV7eU",
-      "title": "Durood-e-Ibrahim | Beautiful Quran Recitation | Egzon Ibrahimi #shorts #quran #islamishorts #islam",
-      "channelId": "UCzGb0W-JzNwfzc05S8ytPrQ",
-      "channelTitle": "Islamic Content 708",
-      "thumbnailUrl": "https://i.ytimg.com/vi/JUGSNCAV7eU/hqdefault.jpg",
-      "publishedAt": "2026-12-19T05:00:14Z",
-      "durationSeconds": 40,
-      "category": "recitation"
-    },
-    {
-      "videoId": "dEpQCmlT_WI",
-      "title": "Surah Al-Fatiha | Beautiful Quran Recitation | سورة الفاتحة | Egzon #Shorts #alfatihah EP544",
-      "channelId": "UCMlP9qNXsHkhYxadNME-YSw",
-      "channelTitle": "Quran Daily",
-      "thumbnailUrl": "https://i.ytimg.com/vi/dEpQCmlT_WI/hqdefault.jpg",
-      "publishedAt": "2026-12-19T04:30:11Z",
       "durationSeconds": 35,
       "category": "surah"
     },
@@ -265,26 +225,6 @@
       "category": "surah"
     },
     {
-      "videoId": "yj4TiWHH4aA",
-      "title": "Surah At-Teen Beautiful Quran Recitation #quranrecitation #alquran #holyquran #koran #viral",
-      "channelId": "UC7hAv4NsLmFl2M1J0oUjfrg",
-      "channelTitle": "RelaxingRecitation",
-      "thumbnailUrl": "https://i.ytimg.com/vi/yj4TiWHH4aA/hqdefault.jpg",
-      "publishedAt": "2026-12-19T03:00:02Z",
-      "durationSeconds": 46,
-      "category": "surah"
-    },
-    {
-      "videoId": "5BcTacAuD60",
-      "title": "Surah Qadr 🤍 | سورة القدر | Beautiful Quran Recitation",
-      "channelId": "UC4YU-Vz39DuZL4pExKE__cQ",
-      "channelTitle": "The Voice Of Quran Majeed",
-      "thumbnailUrl": "https://i.ytimg.com/vi/5BcTacAuD60/hqdefault.jpg",
-      "publishedAt": "2026-12-18T15:30:33Z",
-      "durationSeconds": 37,
-      "category": "surah"
-    },
-    {
       "videoId": "c0ffZdn2F2k",
       "title": "Beautiful Quran Recitation & Meaning| #Shorts#islam#deensayings#muslim#hazrataliwisdom#shorts",
       "channelId": "UCei3tFV_9KVbn0IF4PRwwzw",
@@ -292,26 +232,6 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/c0ffZdn2F2k/hqdefault.jpg",
       "publishedAt": "2026-12-18T14:05:50Z",
       "durationSeconds": 6,
-      "category": "recitation"
-    },
-    {
-      "videoId": "VqXRyNWm1vY",
-      "title": "Surah Al-Falaq | 🇸🇦 Yasser Al-Dosari | Beautiful Quran Recitation with Bangla & English Translation",
-      "channelId": "UC6f9HMBKHFTPg2DakLIG7jg",
-      "channelTitle": "ইসলামের পথে এসো 86",
-      "thumbnailUrl": "https://i.ytimg.com/vi/VqXRyNWm1vY/hqdefault.jpg",
-      "publishedAt": "2026-12-18T13:20:04Z",
-      "durationSeconds": 23,
-      "category": "surah"
-    },
-    {
-      "videoId": "UsCJZxwfvoQ",
-      "title": "Красивое чтение Корана#Коран #АльКоран #ислам #чтениеКорана #красивыйголос #quran #tilawah #qori",
-      "channelId": "UCz99nG6ke3OmSApDM9eqLow",
-      "channelTitle": "Suara Masjid",
-      "thumbnailUrl": "https://i.ytimg.com/vi/UsCJZxwfvoQ/hqdefault.jpg",
-      "publishedAt": "2026-12-18T12:30:15Z",
-      "durationSeconds": 23,
       "category": "recitation"
     },
     {
@@ -335,16 +255,6 @@
       "category": "recitation"
     },
     {
-      "videoId": "4BvH3HrISfM",
-      "title": "Surah Al-Jumu'ah ❤️ | Beautiful Quran Recitation | Peaceful Heart Touching Tilawat #Shorts",
-      "channelId": "UC2qnPGzVTIvUMmvNZ58wNLA",
-      "channelTitle": "Quran Recitation Station",
-      "thumbnailUrl": "https://i.ytimg.com/vi/4BvH3HrISfM/hqdefault.jpg",
-      "publishedAt": "2026-12-18T09:40:16Z",
-      "durationSeconds": 44,
-      "category": "surah"
-    },
-    {
       "videoId": "OPAxQmlp6zY",
       "title": "سورة الانشراح تلاوة القرآن الكريم استخدام الصوت #quran #tilawat #dakwah #doa #islam #shorts",
       "channelId": "UCyM67WVFoxHns0AHaioBy3g",
@@ -353,16 +263,6 @@
       "publishedAt": "2026-12-18T07:59:57Z",
       "durationSeconds": 41,
       "category": "surah"
-    },
-    {
-      "videoId": "yj9DqzHoGTw",
-      "title": "Beautiful Quran recitation",
-      "channelId": "UCsci17ktUpjKMVxKV4jMphA",
-      "channelTitle": "Muhammad umar",
-      "thumbnailUrl": "https://i.ytimg.com/vi/yj9DqzHoGTw/hqdefault.jpg",
-      "publishedAt": "2026-12-18T07:02:03Z",
-      "durationSeconds": 41,
-      "category": "recitation"
     },
     {
       "videoId": "UA9vHB5zujM",
@@ -375,14 +275,14 @@
       "category": "surah"
     },
     {
-      "videoId": "BhHjM5urrGM",
-      "title": "Beautiful Quran Recitation & Meaning| #Shorts#islam#deensayings#muslim#hazrataliwisdom#shorts",
-      "channelId": "UCei3tFV_9KVbn0IF4PRwwzw",
-      "channelTitle": "Aqsa khan",
-      "thumbnailUrl": "https://i.ytimg.com/vi/BhHjM5urrGM/hqdefault.jpg",
-      "publishedAt": "2026-12-18T04:06:55Z",
-      "durationSeconds": 7,
-      "category": "recitation"
+      "videoId": "gIhgYVjOy1Y",
+      "title": "Surah Al-Fil | Ayah 2 🤍Beautiful Quran Recitation with Tajweed.📲 WhatsApp: +92 311 8507657",
+      "channelId": "UCcobX1ncSVvvg2X_btJBbPw",
+      "channelTitle": "Hussan ul quran academy",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gIhgYVjOy1Y/hqdefault.jpg",
+      "publishedAt": "2026-12-18T03:40:49Z",
+      "durationSeconds": 9,
+      "category": "ayah"
     },
     {
       "videoId": "bkaTeRVxd8A",
@@ -395,16 +295,6 @@
       "category": "recitation"
     },
     {
-      "videoId": "egsxPIsIAY4",
-      "title": "beautiful Quran recitation famous #quran #viral # #quranrecitation #allah #surah",
-      "channelId": "UCGUJiO8mFmLQkJIxHhACHHA",
-      "channelTitle": "Tilawat e Quran e Pak",
-      "thumbnailUrl": "https://i.ytimg.com/vi/egsxPIsIAY4/hqdefault.jpg",
-      "publishedAt": "2026-12-17T14:30:17Z",
-      "durationSeconds": 30,
-      "category": "surah"
-    },
-    {
       "videoId": "BFi5ie6fq54",
       "title": "Beautiful Quran Recitation | Peaceful Heart 🤍📖 #quran",
       "channelId": "UCGW9aXTaElpc0yiB01GEFaA",
@@ -413,16 +303,6 @@
       "publishedAt": "2026-12-17T14:00:32Z",
       "durationSeconds": 28,
       "category": "recitation"
-    },
-    {
-      "videoId": "5faxxtT0wwg",
-      "title": "🌙 Surah Al-Mulk Beautiful Quran Recitation ❤️ | سورة الملك | Heart Touching Egzon #Shorts #surahmulk",
-      "channelId": "UCcrk6zR55g1x_u5OlVgdmQg",
-      "channelTitle": "Noor- e - aayat",
-      "thumbnailUrl": "https://i.ytimg.com/vi/5faxxtT0wwg/hqdefault.jpg",
-      "publishedAt": "2026-12-17T13:00:31Z",
-      "durationSeconds": 51,
-      "category": "surah"
     },
     {
       "videoId": "9dewqJRl-6Q",
@@ -445,26 +325,6 @@
       "category": "surah"
     },
     {
-      "videoId": "5msb1eNDPMU",
-      "title": "🤲 سورۃ الکوثر ❤️ | مکمل تلاوت | Beautiful Quran Recitation 🌙",
-      "channelId": "UCq8hThigDU0G15H07AUlypA",
-      "channelTitle": "IslamicRRvideo",
-      "thumbnailUrl": "https://i.ytimg.com/vi/5msb1eNDPMU/hqdefault.jpg",
-      "publishedAt": "2026-12-17T11:50:40Z",
-      "durationSeconds": 11,
-      "category": "recitation"
-    },
-    {
-      "videoId": "llsRRYWOTgU",
-      "title": "Красивое чтение Корана#Коран #АльКоран #ислам #чтениеКорана #красивыйголос #quran #tilawah #qori",
-      "channelId": "UCz99nG6ke3OmSApDM9eqLow",
-      "channelTitle": "Suara Masjid",
-      "thumbnailUrl": "https://i.ytimg.com/vi/llsRRYWOTgU/hqdefault.jpg",
-      "publishedAt": "2026-12-17T11:00:18Z",
-      "durationSeconds": 27,
-      "category": "recitation"
-    },
-    {
       "videoId": "MQnhKMtGx7E",
       "title": "Dil Ko Chune Wali Surah Rahman ki Tilawat 😴 | Ya Shah Rukh khaan Aor Dipika King ka Song",
       "channelId": "UCHGrM6ofulHcflQNK30LiaQ",
@@ -485,6 +345,16 @@
       "category": "recitation"
     },
     {
+      "videoId": "bVHqsim70eg",
+      "title": "🌙 SURAH AL-IKHLAS | BEAUTIFUL QURAN RECITATION | HEART-TOUCHING & PEACEFUL",
+      "channelId": "UCOLZtP1EojgmQOnEy3Ncrjw",
+      "channelTitle": "B B SUEL",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bVHqsim70eg/hqdefault.jpg",
+      "publishedAt": "2026-12-17T00:30:22Z",
+      "durationSeconds": 19,
+      "category": "surah"
+    },
+    {
       "videoId": "WnSE9yJtsZA",
       "title": "🎣 Peaceful Fishing in Nature | Relaxing Moments & Beautiful Quran Recitation 🤍🌿",
       "channelId": "UC262iCE8TNbEfNzbxJ9fW3g",
@@ -495,24 +365,14 @@
       "category": "recitation"
     },
     {
-      "videoId": "yf6spe1LR7g",
-      "title": "Surah Al Fatiha ❤️ The Most Beautiful Quran Recitation | Opening of the Holy Quran#shorts #viral#yt",
-      "channelId": "UCz9J3o9THCUc-HWSd27wu-g",
-      "channelTitle": "Hafiz Hayat 850",
-      "thumbnailUrl": "https://i.ytimg.com/vi/yf6spe1LR7g/hqdefault.jpg",
-      "publishedAt": "2026-12-16T03:57:04Z",
-      "durationSeconds": 34,
-      "category": "surah"
-    },
-    {
-      "videoId": "E0Sp2meRVRA",
-      "title": "An-Nas A Beautiful Quran Recitation 🌙🤲 #surahnas #quran #shorts",
-      "channelId": "UCbL6VCpC8KU9-cOEHpvAQJg",
-      "channelTitle": "Afza Quran",
-      "thumbnailUrl": "https://i.ytimg.com/vi/E0Sp2meRVRA/hqdefault.jpg",
-      "publishedAt": "2026-12-15T15:20:49Z",
-      "durationSeconds": 31,
-      "category": "surah"
+      "videoId": "74BM-Tqiefc",
+      "title": "Beautiful Quran Recitation & Meaning| #Shorts#islam#deensayings#muslim#hazrataliwisdom#shorts",
+      "channelId": "UCei3tFV_9KVbn0IF4PRwwzw",
+      "channelTitle": "Aqsa khan",
+      "thumbnailUrl": "https://i.ytimg.com/vi/74BM-Tqiefc/hqdefault.jpg",
+      "publishedAt": "2026-12-16T02:21:06Z",
+      "durationSeconds": 15,
+      "category": "recitation"
     },
     {
       "videoId": "U2TkrM5eGYA",
@@ -525,14 +385,44 @@
       "category": "surah"
     },
     {
-      "videoId": "-9hB2H7HnVs",
-      "title": "Ayatul Kursi ❤️ | Most Beautiful Quran Recitation 🕋🤲 | Heart Touching Tilawat #AyatulKursi",
-      "channelId": "UCRSBzvc5uFZ7lH13qGP__Qg",
-      "channelTitle": "Mufti Sahab",
-      "thumbnailUrl": "https://i.ytimg.com/vi/-9hB2H7HnVs/hqdefault.jpg",
-      "publishedAt": "2026-12-15T12:30:24Z",
-      "durationSeconds": 52,
-      "category": "ayah"
+      "videoId": "lzIVLaeYUg0",
+      "title": "🌹 Surah Al-Kausar ❤️ Beautiful Quran Recitation| سورة الكوثر | Heart Touch |Egzon #Shorts #alkautsar",
+      "channelId": "UCcrk6zR55g1x_u5OlVgdmQg",
+      "channelTitle": "Noor- e - aayat",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lzIVLaeYUg0/hqdefault.jpg",
+      "publishedAt": "2026-12-15T08:00:10Z",
+      "durationSeconds": 15,
+      "category": "surah"
+    },
+    {
+      "videoId": "OgrL1S_W0is",
+      "title": "Most beautiful Quran     Recitation #quranrecitation",
+      "channelId": "UCOrBdWz_xC2w_2FMnIN2VYg",
+      "channelTitle": "way to go haven",
+      "thumbnailUrl": "https://i.ytimg.com/vi/OgrL1S_W0is/hqdefault.jpg",
+      "publishedAt": "2026-12-15T03:29:08Z",
+      "durationSeconds": 55,
+      "category": "recitation"
+    },
+    {
+      "videoId": "-0kAVAFKR94",
+      "title": "Surah Al-Fatiha ❤️ | Beautiful Quran Recitation | سورة الفاتحة | Islahi Bate #shorts #alfatihah",
+      "channelId": "UCLY0vlFNviO6hK8G7-K5n-w",
+      "channelTitle": "ISLAHI BATE BY PATEL ZAKARIYA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-0kAVAFKR94/hqdefault.jpg",
+      "publishedAt": "2026-12-14T17:00:14Z",
+      "durationSeconds": 37,
+      "category": "surah"
+    },
+    {
+      "videoId": "BLjqgfegF8c",
+      "title": "Surah Al-Falaq 🤍 | Beautiful Quran Recitation 🕋 | Heart Touching Tilawat #Shorts",
+      "channelId": "UCvWNeQ80N7nuxXFboMF7YhA",
+      "channelTitle": "Al_Furkan0786",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BLjqgfegF8c/hqdefault.jpg",
+      "publishedAt": "2026-12-14T15:00:16Z",
+      "durationSeconds": 28,
+      "category": "surah"
     },
     {
       "videoId": "5DAI6azI2jA",
@@ -555,6 +445,16 @@
       "category": "surah"
     },
     {
+      "videoId": "P-lEpI385aY",
+      "title": "Beautiful Quran Recitation 💎 Surah Al-Ikhlas | Peaceful Heart Touching Tilawat ✨ #Quran  #Shorts",
+      "channelId": "UCnFWQ1hyNyT-5u3WYphiSJQ",
+      "channelTitle": "Quran Heart",
+      "thumbnailUrl": "https://i.ytimg.com/vi/P-lEpI385aY/hqdefault.jpg",
+      "publishedAt": "2026-12-14T12:30:29Z",
+      "durationSeconds": 19,
+      "category": "surah"
+    },
+    {
       "videoId": "my5vTksHv3o",
       "title": "Surah Yasin ❤️ | Beautiful Quran Recitation | Heart Touching Tilawat #shorts#viral #islam #quran",
       "channelId": "UCl2u3wEF9r3SqxTLiNHBlKg",
@@ -563,6 +463,36 @@
       "publishedAt": "2026-12-14T12:30:05Z",
       "durationSeconds": 53,
       "category": "surah"
+    },
+    {
+      "videoId": "4Xu-bv9hi4I",
+      "title": "Beautiful Quran Recitation#الله #قرآن #QuranRecitation #Tilawat #HolyQuranدعا #Quran #Islam #Allah»",
+      "channelId": "UCLTpMFUt1FqMtqE845hITGQ",
+      "channelTitle": "OUR  DEAR GOD",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4Xu-bv9hi4I/hqdefault.jpg",
+      "publishedAt": "2026-12-14T10:30:33Z",
+      "durationSeconds": 27,
+      "category": "recitation"
+    },
+    {
+      "videoId": "gpZmY5kH3D8",
+      "title": "Beautiful Quran Recitation & Meaning 🕋 | #Shorts #quotes #islamicquotes #islamicvideo #shorts",
+      "channelId": "UCGmw6b8KnALNo5KRcVqhIeQ",
+      "channelTitle": "ILM WAL-HIKMAH",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gpZmY5kH3D8/hqdefault.jpg",
+      "publishedAt": "2026-12-14T09:29:58Z",
+      "durationSeconds": 5,
+      "category": "recitation"
+    },
+    {
+      "videoId": "tdL2lEDuEd8",
+      "title": "🕋 The Most Beautiful Quran Recitation | Heart-Touching Tilawat 🤍",
+      "channelId": "UC-jG2LEBRyUAgZnO6-zjRcA",
+      "channelTitle": "MuslimOrigin",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tdL2lEDuEd8/hqdefault.jpg",
+      "publishedAt": "2026-12-14T07:05:04Z",
+      "durationSeconds": 24,
+      "category": "recitation"
     },
     {
       "videoId": "Ck47NrwhRkY",
@@ -575,14 +505,64 @@
       "category": "recitation"
     },
     {
-      "videoId": "U-153l9uEVA",
-      "title": "Kul ya Aiyuhal Kafirun💥 Qur'an tilawat SURAH Kafirun #shorts#viral#সূরা কাফিরুন#quranrecitation#sura",
-      "channelId": "UCnPOjOttBpSSzQ9Lu0kyMUg",
-      "channelTitle": "The Miraj Islamic tv",
-      "thumbnailUrl": "https://i.ytimg.com/vi/U-153l9uEVA/hqdefault.jpg",
-      "publishedAt": "2026-12-13T15:29:27Z",
-      "durationSeconds": 39,
+      "videoId": "XjcF73dOv-w",
+      "title": "Surah Al-Fatiha ❤️🌹  | سورة الفاتحة ✨ | Beautiful Quran Recitation | Heart Touching Tilawat| #surah",
+      "channelId": "UCKu3lDkCibhlJdJeURYUckA",
+      "channelTitle": "Islamic New States",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XjcF73dOv-w/hqdefault.jpg",
+      "publishedAt": "2026-12-13T14:20:39Z",
+      "durationSeconds": 35,
       "category": "surah"
+    },
+    {
+      "videoId": "vWpyus9_UVA",
+      "title": "Surah Al-Asr | Beautiful Quran Recitation | Heart Touching Tilawat | قاری رحمت اللہ صدیقی",
+      "channelId": "UCTPIMX5-bwhgs0t7PsDWFqg",
+      "channelTitle": "Qari Rahmatullah Siddiqui",
+      "thumbnailUrl": "https://i.ytimg.com/vi/vWpyus9_UVA/hqdefault.jpg",
+      "publishedAt": "2026-12-13T12:08:22Z",
+      "durationSeconds": 11,
+      "category": "surah"
+    },
+    {
+      "videoId": "Pt86Z0eRFNE",
+      "title": "Beautiful Quran Recitation#الله #قرآن #QuranRecitation #Tilawat #HolyQuranدعا #Quran #Islam #Allah»",
+      "channelId": "UCLTpMFUt1FqMtqE845hITGQ",
+      "channelTitle": "OUR  DEAR GOD",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Pt86Z0eRFNE/hqdefault.jpg",
+      "publishedAt": "2026-12-13T10:30:22Z",
+      "durationSeconds": 25,
+      "category": "recitation"
+    },
+    {
+      "videoId": "0xxgqnAxH1w",
+      "title": "best quran tilawat in the world 🌍 Beautiful Quran Recitation Video 😡 SURAH AL Baqarah #viral #shorts",
+      "channelId": "UCS6BzaS6WP42Yd3qVbnZ3pQ",
+      "channelTitle": "Ilyas beautiful Quran",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0xxgqnAxH1w/hqdefault.jpg",
+      "publishedAt": "2026-12-13T09:11:05Z",
+      "durationSeconds": 23,
+      "category": "surah"
+    },
+    {
+      "videoId": "N_wwLj5giI8",
+      "title": "Beautiful Quran Recitation & Meaning| #Shorts#islam#deensayings#muslim#hazrataliwisdom#shorts",
+      "channelId": "UCei3tFV_9KVbn0IF4PRwwzw",
+      "channelTitle": "Aqsa khan",
+      "thumbnailUrl": "https://i.ytimg.com/vi/N_wwLj5giI8/hqdefault.jpg",
+      "publishedAt": "2026-12-13T03:45:59Z",
+      "durationSeconds": 5,
+      "category": "recitation"
+    },
+    {
+      "videoId": "X8LhduSvIGc",
+      "title": "Beautiful Quran Recitation#الله #قرآن #QuranRecitation #Tilawat #HolyQuranدعا #Quran #Islam #Allah»",
+      "channelId": "UCLTpMFUt1FqMtqE845hITGQ",
+      "channelTitle": "OUR  DEAR GOD",
+      "thumbnailUrl": "https://i.ytimg.com/vi/X8LhduSvIGc/hqdefault.jpg",
+      "publishedAt": "2026-12-13T03:30:33Z",
+      "durationSeconds": 31,
+      "category": "recitation"
     },
     {
       "videoId": "cXNVg-5gOBE",
@@ -605,6 +585,26 @@
       "category": "surah"
     },
     {
+      "videoId": "ImGi5FZZZws",
+      "title": "Surah Al Fatiha ❤️ || Heart Touching Tilawat Quran | سورة الفاتحة | Listen & Earn blessings",
+      "channelId": "UCRv4N_95r_piFjZC7Sk29NA",
+      "channelTitle": "Noor Of Quran",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ImGi5FZZZws/hqdefault.jpg",
+      "publishedAt": "2026-12-12T13:24:42Z",
+      "durationSeconds": 35,
+      "category": "surah"
+    },
+    {
+      "videoId": "VkDkscTT5wk",
+      "title": "Beautiful Quran Recitation#الله #قرآن #QuranRecitation #Tilawat #HolyQuranدعا #Quran #Islam #Allah»",
+      "channelId": "UCLTpMFUt1FqMtqE845hITGQ",
+      "channelTitle": "OUR  DEAR GOD",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VkDkscTT5wk/hqdefault.jpg",
+      "publishedAt": "2026-12-12T10:30:17Z",
+      "durationSeconds": 25,
+      "category": "recitation"
+    },
+    {
       "videoId": "y62325W1SmY",
       "title": "Sheikh Sudais Soul-Stirring Recitation | Heart Touching Quran Tilawat",
       "channelId": "UCdK3jX0VDeU2ZMeToITnG5w",
@@ -613,6 +613,36 @@
       "publishedAt": "2026-12-12T09:00:33Z",
       "durationSeconds": 29,
       "category": "recitation"
+    },
+    {
+      "videoId": "b0aFaBTSLOA",
+      "title": "🕋 The Most Beautiful Quran Recitation | Heart-Touching Tilawat 🤍",
+      "channelId": "UC-jG2LEBRyUAgZnO6-zjRcA",
+      "channelTitle": "MuslimOrigin",
+      "thumbnailUrl": "https://i.ytimg.com/vi/b0aFaBTSLOA/hqdefault.jpg",
+      "publishedAt": "2026-12-11T13:15:56Z",
+      "durationSeconds": 41,
+      "category": "recitation"
+    },
+    {
+      "videoId": "_6xq1c3tfRE",
+      "title": "Abdul Rahman Al-Sudais        Recitation of the Quran    #makkah #quran #tilawat #sudais",
+      "channelId": "UCBphIZJAuDztwRXcACgYWZA",
+      "channelTitle": "Sheikh Misharyy",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_6xq1c3tfRE/hqdefault.jpg",
+      "publishedAt": "2026-12-11T10:44:45Z",
+      "durationSeconds": 16,
+      "category": "recitation"
+    },
+    {
+      "videoId": "glKFIfoLKVw",
+      "title": "Surah Al-Fatiha ❤️🌹  | سورة الفاتحة ✨ | Beautiful Quran Recitation | Heart Touching Tilawat| #surah",
+      "channelId": "UCKu3lDkCibhlJdJeURYUckA",
+      "channelTitle": "Islamic New States",
+      "thumbnailUrl": "https://i.ytimg.com/vi/glKFIfoLKVw/hqdefault.jpg",
+      "publishedAt": "2026-12-11T08:45:01Z",
+      "durationSeconds": 35,
+      "category": "surah"
     },
     {
       "videoId": "NQwmCLvaKGA",
@@ -633,6 +663,16 @@
       "publishedAt": "2026-11-27T13:00:33Z",
       "durationSeconds": 20,
       "category": "recitation"
+    },
+    {
+      "videoId": "iQgWC3_ui9U",
+      "title": "Surah Falaq with Urdu Translation | سورة الفلق | Beautiful Quran Recitation",
+      "channelId": "UC4YU-Vz39DuZL4pExKE__cQ",
+      "channelTitle": "The Voice Of Quran Majeed",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iQgWC3_ui9U/hqdefault.jpg",
+      "publishedAt": "2026-11-24T13:30:37Z",
+      "durationSeconds": 37,
+      "category": "surah"
     },
     {
       "videoId": "9dmqOunNdpw",
@@ -945,6 +985,16 @@
       "category": "surah"
     },
     {
+      "videoId": "Je5b1v9rZrI",
+      "title": "Most beautiful Quran recitation of Surah Fussilat [41:30] by Mansour Al-Salimi 🤩 Quran shorts",
+      "channelId": "UCq0Uh4OWMmtdSRhoWx7Nx9w",
+      "channelTitle": "OneUmmah",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Je5b1v9rZrI/hqdefault.jpg",
+      "publishedAt": "2023-06-22T13:10:32Z",
+      "durationSeconds": 54,
+      "category": "surah"
+    },
+    {
       "videoId": "puOv302lVIo",
       "title": "Heart touching Quran Recitation Surat Ad-Dhuha by Salim Bahanan Beautiful voice #qurantranslation",
       "channelId": "UCq0Uh4OWMmtdSRhoWx7Nx9w",
@@ -952,56 +1002,6 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/puOv302lVIo/hqdefault.jpg",
       "publishedAt": "2023-06-11T05:01:18Z",
       "durationSeconds": 60,
-      "category": "surah"
-    },
-    {
-      "videoId": "7b0J1MChgmI",
-      "title": "Beautiful Surah Lahab by Sheikh Sudais",
-      "channelId": "UChoz4M9sz1XM982p9eCRpPg",
-      "channelTitle": "IslamDaily",
-      "thumbnailUrl": "https://i.ytimg.com/vi/7b0J1MChgmI/hqdefault.jpg",
-      "publishedAt": "2023-05-24T16:50:25Z",
-      "durationSeconds": 28,
-      "category": "surah"
-    },
-    {
-      "videoId": "NmUa08w1hos",
-      "title": "surah Qadr very beautiful heart touching tilawat status Al sudais Ramzan mubarik jummah tilawat",
-      "channelId": "UCSyxTa4M9I6aeDDWDaX11Sw",
-      "channelTitle": "Al Quran 41",
-      "thumbnailUrl": "https://i.ytimg.com/vi/NmUa08w1hos/hqdefault.jpg",
-      "publishedAt": "2023-03-24T05:26:33Z",
-      "durationSeconds": 36,
-      "category": "surah"
-    },
-    {
-      "videoId": "W70Zp5oB02M",
-      "title": "Surah Al-Fil(سورة الفيل) | Beautiful Quran Recitation | Sheikh Abdur Rahman As Sudais | #IslamShorts",
-      "channelId": "UCFIPSaep5z2aIZIERZc7xbw",
-      "channelTitle": "Deen Al Islam",
-      "thumbnailUrl": "https://i.ytimg.com/vi/W70Zp5oB02M/hqdefault.jpg",
-      "publishedAt": "2022-09-08T13:00:18Z",
-      "durationSeconds": 33,
-      "category": "surah"
-    },
-    {
-      "videoId": "Q1jo32TPCbQ",
-      "title": "Surah Ad-Duha || Sheikh Abdur Rahman As Sudais || Beautiful tilawat ||",
-      "channelId": "UC6j9NHgS1B8Dm-qCDpezYMg",
-      "channelTitle": "Quranic Recitation",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Q1jo32TPCbQ/hqdefault.jpg",
-      "publishedAt": "2020-12-24T14:07:30Z",
-      "durationSeconds": 55,
-      "category": "surah"
-    },
-    {
-      "videoId": "X7ZcOhflUnA",
-      "title": "Quran Recitation 106 Surah Quraysh by Asma Huda with Arabic Text, Translation and Transliteration",
-      "channelId": "UCqX2XQhDwZc9KqopQI7usBg",
-      "channelTitle": "AAallama Bilqalam",
-      "thumbnailUrl": "https://i.ytimg.com/vi/X7ZcOhflUnA/hqdefault.jpg",
-      "publishedAt": "2020-10-09T16:00:08Z",
-      "durationSeconds": 50,
       "category": "surah"
     }
   ]
